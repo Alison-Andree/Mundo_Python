@@ -49,32 +49,29 @@ Os exercícios estão organizados por mundos e seus respectivos módulos, seguin
 ```text
 📦 python-exercicios/
 │
+│
+├── 📁 biblioteca/
+│   ├── 📄 __init__.py
+│   └── 📄 cores.py
+│
 ├── 📁 mundo-1/
-│   ├── 01-primeiros-passos-com-python/
-│   ├── 02-tratando-dados-e-fazendo-contas/
-│   ├── 03-usando-modulos-do-python/
-│   ├── 04-manipulando-texto/
-│   └── 05-condicoes-em-python/
+│   ├── 01-Fundamentos/
+│   ├── 02-primeiros passos/
+│   ├── 02-tratando dados e fazendo contas/
+│   ├── 04-Utilizando módulos/
+│   ├── 05-Manipulando texto/
+│   └── 06-Condições em python/
+│   ├── 07-Cores no terminal/
 │
 ├── 📁 mundo-2/
-│   ├── 01-condicoes-em-python/
-│   ├── 02-repeticoes-for/
-│   └── 03-repeticoes-while/
+│   ├── 01-Condições aninhadas/
+
 │
 ├── 📁 mundo-3/
-│   ├── 01-tuplas/
-│   ├── 02-listas/
-│   ├── 03-dicionarios/
-│   ├── 04-funcoes/
-│   ├── 05-modularizacao/
-│   └── 06-tratamento-de-erros/
+
 │
 ├── 📁 mundo-4/
-│   ├── 01-fundamentos-poo/
-│   ├── 02-pilares-poo/
-│   ├── 03-desafios-poo/
-│   ├── 04-banco-de-dados/
-│   └── 05-crud/
+
 │
 └── 📄 README.md
 ```
