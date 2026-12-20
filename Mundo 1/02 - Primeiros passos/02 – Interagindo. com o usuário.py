@@ -5,4 +5,4 @@ nome = input("Qual é o seu nome? ")
 cidade = input("De qual cidade você é? ")
 
 print(f"\nÉ um prazer em te conhecer! {nome}")
-print(f"{cidade} é uma linda cidade")
+print(f"Que legal! {cidade} é uma ótima cidade.")
